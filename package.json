@@ -1,5 +1,5 @@
 {
-  "name": "casainterio",
+  "name": "casainterior",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -11,8 +11,6 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
-    "framer-motion": "^14.14.0",
-    "lucide-react": "^1.78.0",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
     "tailwindcss": "^4.3.5"
